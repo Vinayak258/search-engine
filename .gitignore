@@ -1,0 +1,8 @@
+# Ignore build artifacts
+*.exe
+*.o
+*.obj
+bin/
+build/
+.vscode/
+*.dSYM/

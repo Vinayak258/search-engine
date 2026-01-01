@@ -1,0 +1,7 @@
+ADD 1
+Data structures and algorithms are fundamental.
+ADD 2
+Search engines use inverted indexes.
+SEARCH data structures
+PAGE 1
+EXIT
